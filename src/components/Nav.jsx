@@ -16,8 +16,11 @@ export default function Nav() {
     <header className={`nav ${scrolled ? 'nav--scrolled' : ''}`}>
       <div className="nav__row container">
         <a href="/" className="nav__brand">
-          <span className="nav__brand-name">{siteConfig.brandName}</span>
-          <span className="nav__brand-location">{siteConfig.brandLocation}</span>
+          <img src="/images/brand-icon.png" alt="Vimla Loom Crafts" className="nav__brand-icon" />
+          <span className="nav__brand-text">
+            <span className="nav__brand-name">{siteConfig.brandName}</span>
+            <span className="nav__brand-location">{siteConfig.brandLocation}</span>
+          </span>
         </a>
 
         <nav className={`nav__links ${open ? 'nav__links--open' : ''}`} aria-label="Primary">
