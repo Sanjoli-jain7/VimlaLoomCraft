@@ -204,7 +204,6 @@ function Heritage() {
           <span className="eyebrow">{heritageFort.eyebrow}</span>
           <h2 className="vp-heritage__title">{heritageFort.headline}</h2>
           <p className="vp-heritage__body">{heritageFort.body}</p>
-          <p className="vp-heritage__note">Basko Fort photography to be added</p>
         </div>
       </div>
     </section>
