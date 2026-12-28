@@ -29,14 +29,16 @@ export default function Nav() {
               {link.label}
             </a>
           ))}
-          <a
-            href={siteConfig.retreatsUrl}
-            className="nav__link nav__link--muted"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Vimla Retreats
-          </a>
+          {siteConfig.retreatsUrl && (
+            <a
+              href={siteConfig.retreatsUrl}
+              className="nav__link nav__link--muted"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Vimla Retreats
+            </a>
+          )}
           <a href={siteConfig.bookCta.href} className="btn btn-outline nav__book">
             {siteConfig.bookCta.label}
           </a>
