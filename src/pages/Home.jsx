@@ -1,5 +1,5 @@
 import Nav from '../components/Nav';
-import Hero from '../components/Hero';
+import HeroSlider from '../components/HeroSlider';
 import StorySection from '../components/StorySection';
 import JourneyPreview from '../components/JourneyPreview';
 import CraftPreview from '../components/CraftPreview';
@@ -13,7 +13,7 @@ export default function Home() {
     <>
       <Nav />
       <main>
-        <Hero />
+        <HeroSlider />
         <StorySection />
         <JourneyPreview />
         <CraftPreview />
