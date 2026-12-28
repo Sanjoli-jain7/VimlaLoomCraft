@@ -181,7 +181,7 @@ function MoreToDiscover() {
           {moreCrafts.map((craft) => (
             <div className="vp-more__card reveal" key={craft.title}>
               <div className="vp-more__image">
-                <img src={craft.image} alt={craft.title} loading="lazy" />
+                <img src={craft.image} alt={craft.alt || craft.title} loading="lazy" />
               </div>
               <h3 className="vp-more__card-title">{craft.title}</h3>
               <p className="vp-more__card-note">{craft.note}</p>
