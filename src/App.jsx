@@ -8,20 +8,26 @@ import Gallery from './pages/Gallery';
 import BookExperience from './pages/BookExperience';
 import { useLenis } from './animations/useLenis';
 
-export default function App() {
+export function AppRoutes() {
   useLenis();
 
   return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/experience" element={<Experience />} />
+      <Route path="/craft" element={<Craft />} />
+      <Route path="/village" element={<Village />} />
+      <Route path="/gallery" element={<Gallery />} />
+      <Route path="/visit" element={<Visit />} />
+      <Route path="/book" element={<BookExperience />} />
+    </Routes>
+  );
+}
+
+export default function App() {
+  return (
     <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/experience" element={<Experience />} />
-        <Route path="/craft" element={<Craft />} />
-        <Route path="/village" element={<Village />} />
-        <Route path="/gallery" element={<Gallery />} />
-        <Route path="/visit" element={<Visit />} />
-        <Route path="/book" element={<BookExperience />} />
-      </Routes>
+      <AppRoutes />
     </BrowserRouter>
   );
 }
