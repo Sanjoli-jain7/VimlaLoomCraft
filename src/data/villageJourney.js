@@ -4,11 +4,11 @@
 // PLACEHOLDER still needs a real photo dropped into /public/images/.
 
 export const villageHero = {
-  eyebrow: 'The Village Experience',
+  eyebrow: 'Banskho, near Jaipur',
   headline: 'The Village Experience',
   sub: "Where living traditions, skilled hands and Rajasthan's heritage come together.",
-  image: '/images/weaving-loom.jpg',
-  imageAlt: 'Sunlight falling across a traditional loom mid-weave, threads in red, gold and cream',
+  image: '/images/village/village-hero-gate-welcome.jpg',
+  imageAlt: 'Women in bright Rajasthani dress waiting with marigold garlands at the blue-and-white haveli gate',
   primaryCta: { label: 'Explore the Craft', href: '#beyond-the-loom' },
   secondaryCta: { label: 'Plan Your Visit', href: '/visit' },
 };
@@ -18,9 +18,9 @@ export const beyondLoom = {
   headline: 'Beyond the Loom',
   body: 'Step beyond the finished rug and discover the hands, traditions and places that bring every creation to life. A visit here moves past the showroom — into workshops where crafts are still shaped by hand, among artisans who carry generations of knowledge, and through a village where heritage isn’t on display, it’s lived in.',
   images: [
-    { src: '/images/village-beyond-loom-chhatri-pavilion.jpg', alt: 'Historical carved stone pavilion chhatri in the village' },
-    { src: '/images/village-beyond-loom-feeding-cow.jpg', alt: 'A visitor connecting with village life and feeding a sacred cow during the village walk' },
-    { src: '/images/village-beyond-loom-open-gypsy.jpg', alt: 'Father and child on the open-top vintage Gypsy jeep along the village country road' },
+    { src: '/images/recent/garland-welcome-dance.jpg', alt: 'Garlanded international guests dancing with their hosts outside the haveli' },
+    { src: '/images/recent/roti-on-coals.jpg', alt: 'Two women cooking fresh roti over a coal stove in the courtyard' },
+    { src: '/images/recent/kitchen-garden.jpg', alt: 'A guest in a blue sari walking through the vegetable garden' },
   ],
 };
 
@@ -65,8 +65,9 @@ export const lakBangles = {
 // Easy to edit — add or remove entries and the horizontal strip
 // updates on its own.
 export const moreCrafts = [
-  { title: 'Weaving', note: 'Pit looms and pattern, thread by thread.', image: '/images/weaving-loom.jpg' },
-  { title: 'Natural Dyeing', note: 'Indigo, madder and marigold, worked by hand.', image: '/images/dyeing-indigo.jpg' },
+  { title: 'Weaving', note: 'Pit looms and pattern, thread by thread.', image: '/images/recent/guest-weaving-kilim.jpg', alt: 'A guest beating down the weft on a colourful kilim with a hand comb' },
+  { title: 'Natural Dyeing', note: 'Indigo, madder and marigold, worked by hand.', image: '/images/village/village-dyer-wringing-yarn.jpg', alt: 'An artisan in orange gloves wringing freshly dyed pink yarn' },
+  { title: 'Block Printing', note: 'Carved wooden blocks, pressed one by one.', image: '/images/recent/hand-block-printing.jpg', alt: 'A guest printing a pink border onto a dhurrie with a wooden block' },
   { title: 'Spinning', note: 'Raw fibre turned to yarn on a charkha.', image: '/images/spinning-artisan.jpg' },
   { title: 'Hand-Finishing', note: 'Every edge, fringe and knot, checked by hand.', image: '/images/gallery/gallery-fabric-swatches.jpg' },
   { title: 'Basket Weaving', note: 'Jute and grass, coiled into everyday form.', image: '/images/gallery/gallery-basket.jpg' },
