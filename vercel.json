@@ -1,1 +1,8 @@
-{"rewrites":[{"source":"/(.*)","destination":"/index.html"}]}
+{
+  "rewrites": [
+    { "source": "/blog", "destination": "/blog/index.html" },
+    { "source": "/blog/:slug", "destination": "/blog/:slug/index.html" },
+    { "source": "/:page(visit|experience|craft|village|gallery|book)", "destination": "/:page/index.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

@@ -1,4 +1,4 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
 
-Sitemap: https://vimlaloomcraftexperience.com/sitemap.xml
+Sitemap: https://www.vimlaloomcraftexperience.com/sitemap.xml

@@ -53,9 +53,11 @@ export default function Footer() {
               {link.label}
             </a>
           ))}
-          <a href={siteConfig.retreatsUrl} target="_blank" rel="noreferrer">
-            Vimla Retreats
-          </a>
+          {siteConfig.retreatsUrl && (
+            <a href={siteConfig.retreatsUrl} target="_blank" rel="noreferrer">
+              Vimla Retreats
+            </a>
+          )}
         </nav>
 
         <a href={siteConfig.bookCta.href} className="btn btn-outline footer__cta">

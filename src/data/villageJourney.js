@@ -79,7 +79,7 @@ export const heritageFort = {
   // PLACEHOLDER — no Basko Fort photography yet; using an existing
   // haveli-architecture shot as a placeholder backdrop in the meantime.
   image: '/images/architecture-detail-1.jpg',
-  imageAlt: 'PLACEHOLDER — Rajasthani haveli architecture detail, standing in for Basko Fort photography',
+  imageAlt: 'Painted architecture detail on a Rajasthani haveli',
 };
 
 export const journeyContinues = {
@@ -106,7 +106,7 @@ export const goldenTriangle = {
 export const villageActivities = [
   { name: 'Pottery', icon: 'pottery', note: 'Shape clay on a traditional wheel', meta: 'On-site' },
   { name: 'Lak Bangles', icon: 'bangles', note: 'Heat, colour and shape lak by hand', meta: 'On-site' },
-  { name: 'Basko Fort', icon: 'fort', note: 'A short walk from the workshop', meta: '~5 km' },
+  { name: 'Basko Fort', icon: 'fort', note: 'A short walk from the workshop', meta: '~200 m' },
 ];
 
 export const villageFinalCta = {
