@@ -20,12 +20,12 @@ export const experiences = {
         'A first, close look at the craft \u2014 garlanded and welcomed with folk music, then through the dye pots and the loom itself, with tea to close the visit. Fixed-point pickup and return included.',
       guide: null,
       heroImage:
-        '/images/visitors-dyeing-hall-1.jpg',
-      heroImageAlt: 'Guests arriving by open Gypsy at the Vimla workshop gate',
+        '/images/recent/weaver-and-guest-at-loom.jpg',
+      heroImageAlt: 'A guest sitting with a weaver at the loom',
       inclusions: [
         {
           label: 'Traditional Welcome',
-          image: '/images/visit-family-welcome.jpg',
+          image: '/images/recent/welcome-at-haveli-gate.jpg',
         },
         {
           label: 'Vintage Car / Gypsy Journey',
@@ -41,7 +41,7 @@ export const experiences = {
         },
         {
           label: 'Hands-on Craft',
-          image: '/images/visit-artisans-craft.jpg',
+          image: '/images/recent/block-printing-demonstration.jpg',
         },
         {
           label: 'Showroom Visit',
@@ -71,7 +71,7 @@ export const experiences = {
       inclusions: [
         {
           label: 'Traditional Welcome',
-          image: '/images/visit-family-welcome.jpg',
+          image: '/images/recent/welcome-at-haveli-gate.jpg',
         },
         {
           label: 'Vintage Car / Gypsy Journey',
@@ -87,7 +87,7 @@ export const experiences = {
         },
         {
           label: 'Hands-on Weaving',
-          image: '/images/weaving-loom.jpg',
+          image: '/images/recent/guest-weaving-kilim.jpg',
         },
         {
           label: 'Village Walk',
@@ -125,12 +125,12 @@ export const experiences = {
         'A guided first look at the craft, from raw wool to finished rug, with a traditional Rajasthani welcome and an English-speaking guide throughout. Fixed-point pickup and return included.',
       guide: 'An English-speaking guide stays with you throughout the journey.',
       heroImage:
-        '/images/visitors-loom-hall.jpg',
-      heroImageAlt: 'A guide showing a visitor the dyeing process',
+        '/images/recent/dyeing-demonstration.jpg',
+      heroImageAlt: 'Garlanded visitors watching artisans dye yarn in the dye house',
       inclusions: [
         {
           label: 'Traditional Welcome',
-          image: '/images/visit-family-welcome.jpg',
+          image: '/images/recent/welcome-at-haveli-gate.jpg',
         },
         {
           label: 'Vintage Car / Gypsy Journey',
@@ -147,7 +147,7 @@ export const experiences = {
         },
         {
           label: 'Hands-on Craft',
-          image: '/images/visit-artisans-craft.jpg',
+          image: '/images/recent/block-printing-demonstration.jpg',
         },
         {
           label: 'Showroom Visit',
@@ -177,7 +177,7 @@ export const experiences = {
       inclusions: [
         {
           label: 'Traditional Welcome',
-          image: '/images/visit-family-welcome.jpg',
+          image: '/images/recent/welcome-at-haveli-gate.jpg',
         },
         {
           label: 'Vintage Car / Gypsy Journey',
