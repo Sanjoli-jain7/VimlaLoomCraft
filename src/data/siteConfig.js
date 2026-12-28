@@ -11,10 +11,12 @@ export const siteConfig = {
     { label: 'Village', href: '/village' },
     { label: 'Gallery', href: '/gallery' },
     { label: 'Experience', href: '/visit' },
+    { label: 'Blog', href: '/blog' },
   ],
   // Vimla Retreats will eventually live on its own domain.
-  // Swap this URL when it's ready — nothing else needs to change.
-  retreatsUrl: 'https://retreats.vimla.example.com',
+  // The menu and footer link stays hidden while this is empty. Paste the
+  // real URL here when the site is ready and it appears on its own.
+  retreatsUrl: '',
   bookCta: {
     label: 'Book Your Experience',
     href: '/book',
@@ -44,6 +46,6 @@ export const siteConfig = {
 export const contactInfo = {
   address: 'R5H2+J6P, near Jain Temple, Banskho, Chitori, Rajasthan 303305',
   phone: '+91 70733 64676',
-  whatsapp: '916376910620',
+  whatsapp: '917073364676',
   email: 'vimlaloomcraftexperience@gmail.com',
 };
