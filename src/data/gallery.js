@@ -10,6 +10,88 @@ export const galleryIntro = {
   body: 'The workshop, the process, the people and the pieces \u2014 a running look at life at Vimla.',
 };
 
+// Photos from recent guest visits, shown first on the Gallery page.
+// Files live in /public/images/recent/.
+export const recentVisits = [
+  {
+    src: '/images/recent/petal-shower-welcome.jpg',
+    alt: 'A garlanded guest laughing under a shower of marigold petals at the haveli door',
+    caption: 'A Shower of Petals',
+  },
+  {
+    src: '/images/recent/dyeing-demonstration.jpg',
+    position: '18% 50%', // which part of the photo stays visible when cropped
+    alt: 'Guests with marigold garlands watching artisans wring freshly dyed pink yarn in the dye house',
+    caption: 'In the Dye House',
+  },
+  {
+    src: '/images/recent/weaver-and-guest-at-loom.jpg',
+    alt: 'A weaver and a guest in a red bandhani sari sitting together at the loom',
+    caption: 'Side by Side at the Loom',
+  },
+  {
+    src: '/images/recent/welcome-at-haveli-gate.jpg',
+    alt: 'Women in bright Rajasthani dress waiting with marigold garlands at the blue-and-white haveli gate',
+    caption: 'Waiting at the Gate',
+  },
+  {
+    src: '/images/recent/block-printing-demonstration.jpg',
+    position: '100% 50%', // which part of the photo stays visible when cropped
+    alt: 'Guests watching an artisan press a carved wooden block onto a cream dhurrie',
+    caption: 'Block by Block',
+  },
+  {
+    src: '/images/recent/guest-weaving-kilim.jpg',
+    alt: 'A guest in a yellow sari beating down the weft on a colourful kilim with a hand comb',
+    caption: 'Trying the Weave',
+  },
+  {
+    src: '/images/recent/garland-welcome-dance.jpg',
+    alt: 'Garlanded international guests dancing with their hosts outside the haveli',
+    caption: 'The Welcome Dance',
+  },
+  {
+    src: '/images/recent/roti-on-coals.jpg',
+    alt: 'Two women cooking fresh roti over a coal stove in the courtyard',
+    caption: 'Roti on the Coals',
+  },
+  {
+    src: '/images/recent/guest-beside-weaver.jpg',
+    alt: 'A smiling guest sitting beside a weaver at work on the loom',
+    caption: 'Beside the Weaver',
+  },
+  {
+    src: '/images/recent/women-with-marigold-garlands.jpg',
+    alt: 'Five women in colourful odhnis holding marigold garlands beside the carved wooden door',
+    caption: 'Marigolds Ready',
+  },
+  {
+    src: '/images/recent/hand-block-printing.jpg',
+    alt: 'A guest printing a pink border onto a dhurrie with a wooden block',
+    caption: 'Printing by Hand',
+  },
+  {
+    src: '/images/recent/terrace-swing.jpg',
+    alt: 'Four friends in saris on the terrace swing with the Aravalli hills behind them',
+    caption: 'On the Terrace Swing',
+  },
+  {
+    src: '/images/recent/preparing-flower-petals.jpg',
+    alt: 'Women preparing a plate of marigold petals for the welcome',
+    caption: 'Preparing the Petals',
+  },
+  {
+    src: '/images/recent/kitchen-garden.jpg',
+    alt: 'A guest in a blue sari walking through the vegetable garden',
+    caption: 'In the Kitchen Garden',
+  },
+  {
+    src: '/images/recent/block-printing-table.jpg',
+    alt: 'Guests in saris gathered around a table, printing dhurries with wooden blocks',
+    caption: 'Around the Printing Table',
+  },
+];
+
 export const galleryPhotos = [
   {
     src: '/images/gallery/gallery-rooftop-aravalli-terrace.jpg',

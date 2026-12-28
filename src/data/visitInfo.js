@@ -25,8 +25,8 @@ export const welcomeInfo = {
   headline: 'Welcome, the Rajasthani way.',
   body: 'Every guest is received with the same warmth, in full:',
   items: ['Garland', 'Flower shower', 'Tilak', 'Folk music', 'Traditional Rajasthani welcome', 'Welcome drink'],
-  image: '/images/visit-rajasthani-welcome-garland.jpg',
-  imageAlt: 'An artisan host garlanding a visitor during the traditional Rajasthani welcome',
+  image: '/images/recent/women-with-marigold-garlands.jpg',
+  imageAlt: 'Women in colourful Rajasthani dress holding marigold garlands at the haveli door',
 };
 
 export const experienceOptions = [
