@@ -114,6 +114,7 @@
   gap: 6px;
   background: none;
   border: none;
+  color: inherit;
   padding: 0.4rem;
 }
 
@@ -137,7 +138,12 @@
   }
   .nav__links {
     position: fixed;
-    inset: 0;
+    inset: 0 0 auto 0;
+    /* Explicit height: the scrolled header's backdrop-filter would
+       otherwise shrink this panel to the height of the header. */
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
