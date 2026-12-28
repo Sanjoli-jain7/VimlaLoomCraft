@@ -1,7 +1,7 @@
 import Nav from '../components/Nav';
 import Footer from '../components/Footer';
 import { useReveal } from '../animations/useReveal';
-import { galleryIntro, galleryPhotos, galleryVideos } from '../data/gallery';
+import { galleryIntro, recentVisits, galleryPhotos, galleryVideos } from '../data/gallery';
 import '../styles/gallery-page.css';
 
 function GalleryHero() {
@@ -17,19 +17,23 @@ function GalleryHero() {
   );
 }
 
-function PhotoGrid() {
+function PhotoGrid({ eyebrow, title, photos }) {
   const ref = useReveal({ stagger: 0.04 });
   return (
     <section className="gallery-photos" ref={ref}>
       <div className="container">
+        <div className="gallery-photos__head reveal">
+          <span className="eyebrow">{eyebrow}</span>
+          <h2 className="gallery-photos__title">{title}</h2>
+        </div>
         <div className="gallery-grid">
-          {galleryPhotos.map((photo, i) => (
+          {photos.map((photo, i) => (
             <div
               className="gallery-item reveal"
               key={photo.src}
               style={{ '--gallery-i': i }}
             >
-              <img src={photo.src} alt={photo.alt} loading="lazy" />
+              <img src={photo.src} alt={photo.alt} loading="lazy" style={{ objectPosition: photo.position }} />
               <span className="gallery-item__scrim" aria-hidden="true" />
               <span className="gallery-item__caption">{photo.caption}</span>
             </div>
@@ -71,7 +75,8 @@ export default function Gallery() {
       <Nav />
       <main className="gallery-page">
         <GalleryHero />
-        <PhotoGrid />
+        <PhotoGrid eyebrow="Recent Visits" title="Our guests at Vimla." photos={recentVisits} />
+        <PhotoGrid eyebrow="Life at Vimla" title="The workshop and the pieces." photos={galleryPhotos} />
         <VideoGrid />
       </main>
       <Footer />
